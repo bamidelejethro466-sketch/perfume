@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: hsl(30, 38%, 92%);
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.card {
+  display: flex;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 600px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.image-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.image-section {
+  flex: 1;
+}
+.content-section {
+  flex: 1;
+  padding: 25px;
+}
+.category {
+  letter-spacing: 3px;
+  color: hsl(228, 12%, 48%);
+  font-size: 0.8rem;
+  margin-bottom: 15px;
+}
+.title {
+  font-family: "Fraunces", serif;
+  font-size: 1.8rem;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  color: hsl(212, 21%, 14%);
+}
+.description {
+  color: hsl(228, 12%, 48%);
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+.prize {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.current-prize {
+  font-family: "fraunces", serif;
+  font-size: 1.8rem;
+  color: hsl(158, 36%, 37%);
+}
+.old-prize {
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+  font-size: 0.9rem;
+}
+.add-to-cart {
+  width: 100%;
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
